@@ -17,7 +17,7 @@ return new class extends Migration
             $table->text('body');            // The content of the note
             $table->string('subject');       // e.g. Math, Science, Laravel
             $table->timestamps();            // created_at and updated_at
-
+asdasdasdasd
         });
     }
 
